@@ -2,8 +2,8 @@ Welcome to the Intergalactic DataBase wiki, a database about the Star Wars ficti
 
 ###Group Members:
 
-*Rachel Wong 
-*Noelle Hall
-*Guillermo Terrazas
-*Tipparat Umrod
-*Erin Pennington
+* Rachel Wong 
+* Noelle Hall
+* Guillermo Terrazas
+* Tipparat Umrod
+* Erin Pennington
