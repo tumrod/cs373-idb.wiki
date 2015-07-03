@@ -1,3 +1,7 @@
+#StarHub
+
+----
+
 Welcome to the Intergalactic DataBase wiki, a database about the Star Wars fictional universe!
 
 ###Group Members:
