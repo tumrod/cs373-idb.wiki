@@ -24,3 +24,11 @@ Welcome to the Intergalactic Database wiki, a database about the Star Wars ficti
 * **Rackspace**: server
 * **yUML**
 * **Jinja**
+* **nginx/1.4.6
+* **gunicorn 19.3.0
+* **Python 3.4.0
+* **Supervisor 3.0b2
+* **Flask-SQLAlchemy 2.0
+* **SQLAlchemy 1.0.6
+* **psycopg2 2.4.5
+* **postgresql 9.3.9
